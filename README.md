@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1E293B&height=200&section=header&text=Anuja%20Pawar&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Undergrad%20%2729%20%E2%80%A2%20Full-Stack%20%26%20AI%20Developer&descSize=16&descAlignY=62&descColor=38BDF8" width="100%" alt="Anuja Pawar Header" />
+  <img src="./images/header.svg" width="100%" alt="Anuja Pawar Header" />
 </p>
 
 <p align="center">
@@ -44,8 +44,8 @@ I enjoy turning complex, real-world problems into practical, deployed softwareâ€
 ## ðŸ“Š GitHub Analytics Dashboard
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Anuja-3248&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&bg_color=0D1117" height="185" alt="Anuja-3248 GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anuja-3248&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" height="185" alt="Anuja-3248 Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Anuja-3248&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="185" alt="Anuja-3248 GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Anuja-3248&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&bg_color=0D1117" height="185" alt="Anuja-3248 Top Languages" />
 </p>
 
 <p align="center">
@@ -152,5 +152,5 @@ A tactical disaster-response platform supporting instant SOS dispatch, interacti
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,50:161B22,100:0D1117&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./images/footer.svg" width="100%" alt="Footer Wave" />
 </p>
