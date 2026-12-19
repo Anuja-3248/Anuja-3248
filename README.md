@@ -34,7 +34,7 @@ I enjoy turning complex, real-world problems into practical, deployed software�
 ## 💡 Professional Highlights
 
 - 🎓 **Computer Engineering ('29 · 2nd Year)** — Building strong core CS fundamentals alongside hands-on full-stack and AI engineering.
-- 🚀 **Hackathon & Product Builder** — Designed, built, and deployed end-to-end prototypes across multiple hackathons, including **CAMPORA**, **JalDrishti** (*DevDays Metro Hackathon Pune*), **ResQLink**, **GhostPay AI**, **ScamLens**, and **Disaster X**.
+- 🚀 **Hackathon & Product Builder** — Designed, built, and deployed end-to-end prototypes across multiple hackathons, including **CAMPORA**, **JalDrishti** (*Smart India Hackathon 2026*), **ResQLink**, **GhostPay AI**, **ScamLens**, and **Disaster X**.
 - 🤖 **AI & Full-Stack Integration** — Experienced in connecting modern **React / Next.js / Vite** frontends with **Supabase**, **Firebase**, and **FastAPI** backends, powered by **Google Gemini / Gemma** and **OpenCV** pipelines.
 - 🧩 **DSA & Problem Solving** — Continuously practicing **Data Structures & Algorithms in C++** to write cleaner, faster, and more reliable software.
 - 🌱 **Open Source & Community Leadership** — **GirlScript Summer of Code (GSSoC) 2026 Contributor** and part of the **ACM Student Chapter — Management Team**.
@@ -91,7 +91,7 @@ I enjoy turning complex, real-world problems into practical, deployed software�
 ---
 
 ### 🌊 JalDrishti — Ocean Oil Spill Intelligence & Forensic Attribution
-An end-to-end maritime surveillance platform built at **DevDays Metro Hackathon Pune** to detect spaceborne SAR oil slicks, hindcast hydrodynamic drift paths, and attribute likely culprit vessels using AIS telemetry.
+An end-to-end maritime surveillance platform built for **Smart India Hackathon 2026** to detect spaceborne SAR oil slicks, hindcast hydrodynamic drift paths, and attribute likely culprit vessels using AIS telemetry.
 - **Tech Stack:** `TypeScript` · `React` · `Vite` · `Tailwind CSS` · `Leaflet` · `Python` · `FastAPI` · `OpenCV` · `Pandas` · `NumPy`
 - <a href="https://github.com/Anuja-3248/JalDrishti"><img src="https://img.shields.io/badge/GitHub_Repo-181717?style=flat-square&logo=github&logoColor=white" alt="JalDrishti Repo" /></a> <a href="https://jal-drishti-2zwg.vercel.app/"><img src="https://img.shields.io/badge/Live_Deployment-0EA5E9?style=flat-square&logo=vercel&logoColor=white" alt="JalDrishti Live" /></a>
 
