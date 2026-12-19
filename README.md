@@ -127,10 +127,6 @@ A tactical disaster-response platform supporting instant SOS dispatch, interacti
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Anuja-3248&theme=tokyo-night&hide_border=true&area=true&bg_color=0D1117" width="92%" alt="GitHub Contribution Graph" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/38BDF8/Anuja-3248" width="90%" alt="GitHub Contribution Calendar" />
-</p>
-
 ---
 
 ## 🤝 Connect With Me
